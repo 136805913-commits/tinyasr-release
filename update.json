@@ -1,8 +1,8 @@
 {
-  "version": "5.5",
-  "versionCode": 45,
-  "url": "https://github.com/136805913-commits/tinyasr-release/releases/download/v5.5/tinyasr-v5.5-lite.apk",
+  "version": "5.6",
+  "versionCode": 46,
   "size": 29931175,
-  "sha256": "6c97b956b2282ceed88c6d4173e9c1634b2542938e267dde84d2a093fba7a5d8",
-  "notes": "v5.5：中英法三门都能念。设置页可下载中文（24.6MB）/英语（58.3MB）端侧音色，就地显示进度与结果；法语播放加播放头验证与看门狗；启动提示不再误报去装 Google TTS。"
+  "sha256": "922b2eb76607e3fc9a7b799dc61a16b46c45b8d63da8907957a28c5c325cd169",
+  "url": "https://github.com/136805913-commits/tinyasr-release/releases/download/v5.6/tinyasr-v5.6-lite.apk",
+  "notes": "5.6：修中文音色不生效（界面「中文（简体）」与音色目录「中文」不匹配）；中/英/法三门都走端侧音色朗读。"
 }
