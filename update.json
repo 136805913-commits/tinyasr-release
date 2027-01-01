@@ -1,8 +1,8 @@
 {
-  "version": "5.1",
-  "versionCode": 41,
-  "url": "https://github.com/136805913-commits/tinyasr-release/releases/download/v5.1/tinyasr-v5.1-lite.apk",
+  "version": "5.2",
+  "versionCode": 42,
+  "url": "https://github.com/136805913-commits/tinyasr-release/releases/download/v5.2/tinyasr-v5.2-lite.apk",
   "size": 29922983,
-  "sha256": "8c73e5d1bcaed74d96cfcb06bb17138693a9d5e2b609a60c9b7bcbc1d8e2c237",
-  "notes": "法语朗读修好：音色解压改按包内清单逐条复制，不再依赖可能返回空的目录列表；设置页新增“重办法语音色”，进度结果就地显示；朗读后同行报真实结果（念了/没念成+原因）"
+  "sha256": "1665d9eefd89b41b7a6d29b79d8df1ff7e79b1615b925443607d134cb5e55c51",
+  "notes": "修「能找到新版却下不动」：下载前的版本判断改用清单里的版本号；下载改用清单地址；法语音色解压按包内清单走，设置页有「重办法语音色」"
 }
