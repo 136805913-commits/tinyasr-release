@@ -1,8 +1,8 @@
 {
-  "version": "5.2",
-  "versionCode": 42,
-  "url": "https://github.com/136805913-commits/tinyasr-release/releases/download/v5.2/tinyasr-v5.2-lite.apk",
-  "size": 29922983,
-  "sha256": "1665d9eefd89b41b7a6d29b79d8df1ff7e79b1615b925443607d134cb5e55c51",
-  "notes": "修「能找到新版却下不动」：下载前的版本判断改用清单里的版本号；下载改用清单地址；法语音色解压按包内清单走，设置页有「重办法语音色」"
+  "version": "5.4",
+  "versionCode": 44,
+  "url": "https://github.com/136805913-commits/tinyasr-release/releases/download/v5.4/tinyasr-v5.4-lite.apk",
+  "size": 29927079,
+  "sha256": "e0204ad4995a798198c64d1279a9cf98b1dbfa931837ff0da8c1ad659e25a679",
+  "notes": "v5.4：法语朗读。合成进度可见；播放改用 AudioTrack 整段并用播放头判断真出声，不动就换 MediaPlayer；抢音频焦点、音量 0 自动调起；9 秒卡住自动认输并让系统音色代念；设置页新增«播放通路自测（该听到一声嘀）»。"
 }
