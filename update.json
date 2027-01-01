@@ -1,8 +1,8 @@
 {
-  "version": "5.4",
-  "versionCode": 44,
-  "url": "https://github.com/136805913-commits/tinyasr-release/releases/download/v5.4/tinyasr-v5.4-lite.apk",
-  "size": 29927079,
-  "sha256": "e0204ad4995a798198c64d1279a9cf98b1dbfa931837ff0da8c1ad659e25a679",
-  "notes": "v5.4：法语朗读。合成进度可见；播放改用 AudioTrack 整段并用播放头判断真出声，不动就换 MediaPlayer；抢音频焦点、音量 0 自动调起；9 秒卡住自动认输并让系统音色代念；设置页新增«播放通路自测（该听到一声嘀）»。"
+  "version": "5.5",
+  "versionCode": 45,
+  "url": "https://github.com/136805913-commits/tinyasr-release/releases/download/v5.5/tinyasr-v5.5-lite.apk",
+  "size": 29931175,
+  "sha256": "6c97b956b2282ceed88c6d4173e9c1634b2542938e267dde84d2a093fba7a5d8",
+  "notes": "v5.5：中英法三门都能念。设置页可下载中文（24.6MB）/英语（58.3MB）端侧音色，就地显示进度与结果；法语播放加播放头验证与看门狗；启动提示不再误报去装 Google TTS。"
 }
